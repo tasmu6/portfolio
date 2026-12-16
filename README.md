@@ -1,3 +1,2 @@
-# Tasmia's Portfolio
-This is from development branch.
+This is from main branch.
 
